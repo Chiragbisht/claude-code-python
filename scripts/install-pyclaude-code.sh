@@ -17,9 +17,11 @@ mkdir -p "${TARGET_DIR}"
 cat > "${TARGET_PATH}" <<EOF
 #!/usr/bin/env bash
 set -euo pipefail
-cd "${REPO_ROOT}"
 if [ ! -x "${BINARY_PATH}" ]; then
-  cargo build -p rusty-claude-cli --bin claw --manifest-path rust/Cargo.toml
+  (
+    cd "${REPO_ROOT}"
+    cargo build -p rusty-claude-cli --bin claw --manifest-path rust/Cargo.toml
+  )
 fi
 exec "${BINARY_PATH}" "\$@"
 EOF
