@@ -1,3 +1,5 @@
+
+
 # Claw Code Fork
 
 This repository is a fork of Claw Code with local changes for simpler setup and usage.
@@ -9,8 +11,8 @@ I am Chirag Bisht. I am not the owner of Claude Code or Claw Code. The code in t
 Clone the repo:
 
 ```bash
-git clone https://github.com/Chiragbisht/claw-code-python.git
-cd claw-code
+git clone https://github.com/Chiragbisht/claude-code-python.git
+cd claude-code-python
 ```
 
 Create `.env` from the example:
